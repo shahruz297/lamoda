@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     {% for item in cart.items.all %}
+        <div class="popup-product">
+            <img src="{{ item.product.image.url }}" alt="{{ item.product.name }}" class="product-img">
+            <div class="product-info">
+                <h6>{{ item.product.name }}</h6>
+                <p class="text-muted mb-1">{{ item.product.size }}</p>
+                <div class="price-row">
+                    <span class="new-price">{{ item.product.price }} ₸</span>
+                    {% if item.product.old_price %}
+                    <span class="old-price">{{ item.product.old_price }} ₸</span>
+                    {% endif %}
+                </div>
+
+                <div class="quantity-control">
+                    <form action="{% url 'decrease_quantity' item.id %}" method="post" class="d-inline">
+                        {% csrf_token %}
+                        <button type="submit" class="qty-btn">−</button>
+                    </form>
+
+                    <span class="qty">{{ item.quantity }}</span>
+
+                    <form action="{% url 'increase_quantity' item.id %}" method="post" class="d-inline">
+                        {% csrf_token %}
+                        <button type="submit" class="qty-btn">+</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+
+        
+
+</body>
+</html>

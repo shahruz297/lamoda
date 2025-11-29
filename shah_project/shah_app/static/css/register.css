@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #232323;
+    min-height: 100vh;
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.76);
+    z-index: 1;
+}
+
+.register-modal {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    border-radius: 14px;
+    width: 420px;
+    min-width: 260px;
+    padding: 36px 36px 30px 36px;
+    z-index: 10;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.22);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.close-modal {
+    position: absolute;
+    right: 19px;
+    top: 14px;
+    background: transparent;
+    border: none;
+    font-size: 1.65rem;
+    color: #bbb;
+    cursor: pointer;
+    transition: color 0.18s;
+    z-index: 20;
+}
+
+.close-modal:hover {
+    color: #111;
+}
+
+.register-modal h2 {
+    font-size: 1.36rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+    margin-top: 10px;
+    text-align: left;
+    color: #353535;
+}
+
+.modal-extrainfo {
+    font-size: 1rem;
+    color: #454545;
+    margin-bottom: 18px;
+}
+
+.modal-extrainfo a {
+    color: #337ab7;
+    text-decoration: none;
+    margin-left: 4px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.modal-extrainfo a:hover {
+    color: #7c2978;
+}
+
+.register-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.register-form label {
+    font-size: 0.97rem;
+    margin-bottom: 0px;
+    color: #555;
+}
+
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"] {
+    padding: 13px 13px;
+    font-size: 1.08rem;
+    border: none;
+    border-bottom: 2px solid #e3e3e3;
+    outline: none;
+    border-radius: 0;
+    margin-bottom: 0px;
+    background: #fafafa;
+    transition: border-color 0.18s;
+}
+
+.register-form input:focus {
+    border-bottom-color: #ca5485;
+    background: #fff;
+}
+
+.checkbox-field {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 9px;
+    margin-bottom: 15px;
+}
+
+.checkbox-label {
+    font-size: 1rem;
+    color: #222222;
+    margin-left: 7px;
+}
+
+.register-btn {
+    margin-top: 13px;
+    width: 100%;
+    padding: 13px 0;
+    font-size: 1.08rem;
+    background: #e6e6e6;
+    color: #585858;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.17s;
+}
+
+.register-btn:hover {
+    background: #ca5485;
+    color: #fff;
+}
+
+@media (max-width: 530px) {
+    .register-modal {
+        width: 97vw;
+        min-width: 0;
+        padding: 19px 8px 22px 8px;
+    }
+}

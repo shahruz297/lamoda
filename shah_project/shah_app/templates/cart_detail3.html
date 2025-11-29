@@ -1,0 +1,306 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="{% static 'css/cart2.css' %}">
+</head>
+<body>
+    <div class="big">
+        <div class="card1">
+            <img class="picter1" src="{% static 'image/2025-10-08_12-48-02.png' %}" alt="error">
+            <p>г. Шымкент </p>
+        </div>
+        <div class="card2">
+            <img class="picter2" src="{% static 'image/2025-10-08_14-46-41.png' %}" alt="">
+            <p>доставка с примеркой</p>
+        </div>
+        <div class="card3">
+            <img class="picter3" src="{% static 'image/2025-10-09_22-01-49.png' %}" alt="">
+            <p>платите когда хотите</p>
+        </div>
+    </div>
+    <div class="big2">
+        <div class="card4">
+            <p>Женщинам</p>
+            <p>Мужчинам</p>
+            <p>Детям</p>
+        </div>
+        <div class="title1" >
+            <a href="{% url 'home' %}" class="logo-link">
+                <h1>lamoda</h1>
+            </a>
+        </div>
+        <div class="card5">
+            <a href="{% url 'register'%}"><button class="button1">Войти</button></a>
+            <div class="card6">
+                <img class="the1" src="{% static 'image/2025-10-10_20-24-00.png' %}" alt="ошибок">
+                <p>Корзина</p>
+            </div>
+        </div>
+    </div>
+    <div class="card7">
+        <div class="card8">
+            <p>Новинки</p>
+            <p>Одежда</p>
+            <p>Обувь</p>
+            <p>Аксессуары</p>
+            <p>Бренды</p>
+            <p>Premium</p>
+            <p>Спорт</p>
+            <p>Красота</p>
+            <p>Дом</p>
+            <p class="the-p">Made in KZ</p>
+            <p class="the-p">Sale%</p>
+        </div>
+        <form method="get" action="{% url 'home' %}">
+          <div class="search-box">
+              <input type="text" name="q" placeholder="Поиск">
+              <button class="search-button" type="submit">
+                  <img src="{% static 'image/search.png' %}" alt="">
+              </button>
+          </div>
+        </form>
+    </div>
+
+
+
+
+
+
+
+     <div class="the-cart_detail"> 
+        <div class="products-column">   <!--  <<< ЖАҢА -->
+     {% for item in cart.items.all %}
+        <div class="popup-product">
+            <img src="{{ item.product.image.url }}" alt="{{ item.product.name }}" class="product-img">
+            <div class="product-info">
+                <h6>{{ item.product.name }}</h6>
+                <p class="text-muted mb-1">{{ item.product.size }}</p>
+                <div class="price-row">
+                    <span class="new-price">{{ item.product.price }} ₸</span>
+                    {% if item.product.old_price %}
+                    <span class="old-price">{{ item.product.old_price }} ₸</span>
+                    
+                    {% endif %}
+                </div>
+                
+                <div class="quantity-control">
+                    <form action="{% url 'decrease_quantity' item.id %}" method="post" class="d-inline">
+                        {% csrf_token %}
+                        <button type="submit" class="qty-btn">−</button>
+                    </form>
+
+                    <span class="qty">{{ item.quantity }}</span>
+
+                    <form action="{% url 'increase_quantity' item.id %}" method="post" class="d-inline">
+                        {% csrf_token %}
+                        <button type="submit" class="qty-btn">+</button>
+                    </form>
+                </div>
+                <div class="d-dd">
+                    <span>Итого: {{ item.get_total_price }}</span>
+                </div>
+            </div>
+        </div>
+        
+        {% endfor %}
+        </div>
+
+
+
+
+
+
+        <!--left mini card-->
+        <div class="order-card">
+
+            <h2 class="title">Сумма заказа</h2>
+
+            <div class="row">
+                <span>{{ cart.items.count }} товара</span>
+                <span class="price">{{ total_price }} ₸</span>
+            </div>
+
+            <div class="row">
+                <span class="discount-text">Скидка</span>
+                <span class="discount-value">– {{ total_price|add:"-961231" }} ₸</span>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="total-row">
+                <span>Итого</span>
+                <span class="total-price">{{ total_price }} ₸</span>
+            </div>
+
+            <p class="subtitle">Без учета возможной стоимости доставки</p>
+
+            
+            <a href="{% url 'checkout' %}" class="btn-checkout">
+                {{ cart.items.count }} товара • {{ total_price }} ₸
+            </a>
+
+            <div class="promocode-block">
+                <div class="promo-left">
+                    <span class="promo-icon">🏷️</span>
+                    <span class="promo-text">Промокоды</span>
+                </div>
+                <span class="arrow">›</span>
+            </div>
+
+        </div>
+
+        
+        </div>
+
+
+        <!--
+        {% if cart.items.count %}
+        <form action="{% url 'checkout' %}" method="get">
+            <button class="order-route" type="submit">оформить заказ</button>
+        </form>
+        {% else %}
+            <p>Ваша корзина пусто.</p>
+        {% endif %}
+        -->
+
+
+
+            
+
+
+
+
+
+    <div class="lm-info-wrapper">
+    <div class="lm-info-block">
+        <div class="lm-icon"></div>
+        <img src="{% static 'image/2025-11-14_16-47-27.png' %}" alt="Ошибко">
+        <h3>Безопасность платежей</h3>
+        <p>
+            Все операции с банковскими картами проводятся в соответствии
+            с требованиями VISA International, MasterCard Worldwide.
+            Безопасность платежей гарантируется использованием SSL протокола
+            для передачи конфиденциальной информации.
+        </p>
+    </div>
+
+    <div class="lm-info-block">
+        <div class="lm-icon"></div>
+        <img src="{% static 'image/2025-11-14_16-45-21.png' %}" alt="">
+        <h3>Бесплатная экспресс-доставка</h3>
+        <p>
+            Бесплатная доставка по всему Казахстану методом Lamoda Эконом или при
+            выкупе товаров на определенную сумму, согласно условиям по каждому
+            городу индивидуально. При оплате заказа на сайте банковской картой
+            доставка любой службой бесплатна.
+        </p>
+    </div>
+
+    <div class="lm-info-block">
+        <div class="lm-icon"></div>
+        <img src="{% static 'image/2025-11-14_16-51-27.png' %}" alt="">
+        <h3>Примеряйте и оплачивайте только подходящие товары</h3>
+        <p>
+            Вы можете примерить одежду, обувь и другие товары перед покупкой и
+            оплатить только то, что вам подошло и понравилось.
+        </p>
+    </div>
+
+    <div class="lm-info-block">
+        <div class="lm-icon"></div>
+        <img src="{% static 'image/2025-11-14_16-52-46.png' %}" alt="">
+        <h3>Оплата наличными или картой в момент доставки</h3>
+        <p>
+            Предоплата не требуется: вы можете оплатить понравившуюся вещь в
+            момент доставки и заплатить наличными или банковской картой.
+        </p>
+    </div>
+</div>
+
+
+
+
+
+
+        <!--kod end-->
+
+              <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-subscribe">
+        <h2>Скидка 10% за подписку<br>на новинки и акции</h2>
+        <div class="subscribe-form">
+          <input type="email" placeholder="Email">
+          <button>Подписаться</button>
+        </div>
+        <a href="#" class="terms-link">Условия акции</a>
+        <div class="footer-qr">
+          <img src="{% static 'image/2025-10-28_18-08-47.png' %}" alt="QR">
+          <img src="{% static 'image/2025-10-28_18-12-46.png' %}" alt="QR">
+          <p>Скидка 10% на первый заказ<br>в приложении Lamoda</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="column">
+          <h4>Помощь</h4>
+          <ul>
+            <li><a href="#">Статус заказа по номеру</a></li>
+            <li><a href="#">Мои заказы</a></li>
+            <li><a href="#">Условия доставки</a></li>
+            <li><a href="#">Возврат</a></li>
+            <li><a href="#">Как оформить заказ</a></li>
+            <li><a href="#">Как выбрать размер</a></li>
+            <li><a href="#">Центр поддержки Lamoda</a></li>
+            <li><a href="#">Lamoda club</a></li>
+          </ul>
+        </div>
+
+        <div class="column">
+          <h4>О нас</h4>
+          <ul>
+            <li><a href="#">Публичная оферта</a></li>
+            <li><a href="#">Вакансии</a></li>
+          </ul>
+        </div>
+
+        <div class="column">
+          <h4>Партнерам</h4>
+          <ul>
+            <li><a href="#">Стать продавцом маркетплейса</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-middle">
+      <p class="country">🇰🇿 Казахстан</p>
+      <div class="socials">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/145/145812.png" alt="vk"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="inst"></a>
+      </div>
+      <div class="payments">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="Visa">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/MasterCard_Logo.svg" alt="MasterCard">
+        <span>Доступны другие способы оплаты</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <h3>Интернет-магазин одежды, обуви и аксессуаров, косметики и парфюмерии</h3>
+      <div class="footer-nav">
+        <a href="#">Женщинам</a>
+        <a href="#">Мужчинам</a>
+        <a href="#">Девочкам</a>
+        <a href="#">Мальчикам</a>
+        <a href="#">Подборки</a>
+        <a href="#">Бренды</a>
+        <a href="#">О компании</a>
+      </div>
+
+</body>
+</html>

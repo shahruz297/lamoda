@@ -1,0 +1,1313 @@
+.big {
+    display: flex;
+    background-color: black;
+    color: white;
+    height: 30px;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    margin: 0;
+    font-size: 15px;
+}
+body {
+    margin: 0; /* бүкіл беттегі әдепкі бос орынды алып тастайды */
+}
+.card1 {
+    display: flex;
+    align-items: center;
+    padding-left: 150px;
+    padding-top: 10px;
+}
+.card2 {
+    display: flex;
+    align-items: center;
+    padding-left: 725px;
+    padding-top: 10px;
+}
+.card3 {
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+    padding-top: 10px;
+}
+.picter1 {
+    height: 30px;
+}
+.picter2 {
+    height: 25px;
+}
+.picter3 {
+    height: 25px;
+}
+.big2 {
+    display: flex;
+    padding-left: 150px;
+    gap: 25px;
+    align-items: center;
+    padding-top: 15px;
+}
+.title1 {
+    padding-left: 250px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.logo-link {
+    text-decoration: none; /* сызықты алып тастайды */
+    color: black; /* қара түске бояйды */
+    font-family: serif; /* lamoda шрифтіне ұқсас */
+}
+.card4 {
+    display: flex;
+    gap: 25px;
+}
+.card5 {
+    display: flex;
+    gap: 25px;
+    padding-left: 320px;
+    align-items: center;
+}
+.button1 {
+    background-color: white;
+    border-radius: 5px;
+    width: 85px;
+    height: 35px;
+}
+.picter4 {
+    width: 5px;
+    height: 5px;
+}
+.the1 {
+    width: 25px;
+    height: 25px;
+}
+.card6 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* Сілтемедегі тексттің астын алып тастаймыз және түсті қара қыламыз */
+.cart-link {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* p-ға да нақты түс береміз */
+.cart-link p {
+    color: black;
+    margin: 0;
+}
+.card7 {
+    display: flex;
+    margin-bottom: 5px;
+    padding-top: 25px;
+}
+.card8 {
+    display: flex;
+    gap: 20px;
+    padding-left: 150px;
+}
+.the-p {
+    color: red;
+}
+
+
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-left: 85px;
+  height: 35px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-button {
+  background-color: black;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-button img {
+  width: 16px;
+  height: 16px;
+}
+
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* Негізгі блок */
+.banner-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+  width: 81%;
+  margin: 60px auto;
+  font-family: "Inter", sans-serif;
+  margin-bottom: 50px;
+}
+
+/* Сол жақтағы үлкен баннер */
+.banner-left {
+  position: relative;
+}
+
+.main-banner {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.main-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.main-banner:hover img {
+  transform: scale(1.03);
+}
+
+.banner-info {
+  position: absolute;
+  bottom: 20px;
+  left: 25px;
+  color: white;
+}
+
+.banner-info h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.banner-info p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* Оң жақтағы екі кішкентай баннер */
+.banner-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.small-banner {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.small-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.small-banner:hover img {
+  transform: scale(1.03);
+}
+
+.small-banner .banner-info {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  color: white;
+}
+
+.small-banner h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.small-banner p {
+  font-size: 14px;
+  color: #666;
+}
+
+
+
+
+
+
+
+
+.categories-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* Бір қатарда 6 карточка */
+  gap: 15px; /* ара қашықтық */
+  justify-items: center; /* элементтерді орталау */
+  width: 400px;    
+  padding-left: 140px;
+  gap: 33px;
+  padding-top: 15px;
+}
+
+.category-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 180px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 8px 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Сурет */
+.category-card img {
+  width: 60px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Тақырып */
+.category-card h1 {
+  font-size: 14px;
+  color: #222;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Сілтеменің астындағы сызықты өшіру */
+.categories-container a {
+  text-decoration: none; /* underline жойылады */
+  color: inherit; /* түсі бірдей қалады */
+}
+.p-categ {
+  padding-left: 140px;
+}
+
+
+
+
+
+
+/* the 2 banners */
+
+/* promo_trend_final.css
+   Drop into your static/css and link from template.
+   This CSS makes the left mini cards have no extra gaps when they contain only an image,
+   and makes the right big banner fill its container (no grey border).
+   It uses :has() when available and provides a .image-only fallback class.
+*/
+
+:root{
+  --max-width: 1200px;
+  --gutter: 28px;
+  --left-width: 300px;
+  --mini-height: 220px;     /* height for mini-cards that are image-only */
+  --banner-height: 460px;   /* height of the big banner */
+  --muted-color: #9b9b9b;
+  --radius: 8px;
+  --card-bg: #fafafa;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Page base */
+body {
+  margin: 40px;
+  background: #fff;
+  color: #111;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Layout container */
+.trend-section { width:100%; }
+.trend-container {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 0;
+  box-sizing: border-box;
+  padding-top: 35px;
+}
+
+/* LEFT: mini banners column */
+.left-banners {
+  width: var(--left-width);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Default mini-card style (keeps text spacing if card contains text) */
+.left-banners .mini-banner {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  overflow: hidden;
+  box-sizing: border-box;
+  display: block;
+}
+
+/* Default mini image */
+.left-banners .mini-banner > img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 6px;
+  margin: 0 0 12px 0;
+}
+
+/* When card contains ONLY an image: remove padding and let image fill the card
+   1) :has selector (modern browsers)
+   2) .image-only fallback class when :has not supported
+*/
+.left-banners .mini-banner:has(> img:only-child),
+.left-banners .mini-banner.image-only {
+  padding: 0;
+  height: var(--mini-height);
+}
+
+/* Image fills the whole mini-card when it's image-only */
+.left-banners .mini-banner:has(> img:only-child) > img,
+.left-banners .mini-banner.image-only > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: var(--radius); /* rounded corners for the whole card */
+  margin: 0;
+  display: block;
+}
+
+/* RIGHT: big banner */
+.main-banner {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  padding: 0;
+}
+
+/* container that clips rounded corners and hides overflow */
+.banner-inner {
+  position: relative;
+  height: var(--banner-height);
+  border-radius: var(--radius);
+  overflow: hidden !important;
+  background: transparent;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  box-sizing: border-box;
+}
+
+/* Make the big image fill the container (no grey bars) */
+.banner-img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;         /* cover ensures no empty space (image may be cropped) */
+  object-position: center center !important; /* change to 'right top' if head must be visible */
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;          /* rounding is done by .banner-inner */
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* If you want to favor the right-top area (so model head remains visible), add class show-head to <img>:
+   <img class="banner-img show-head" ...>
+*/
+.banner-img.show-head {
+  object-position: right top !important;
+}
+
+/* Small caption area under banner (if you re-add it) */
+.banner-caption {
+  display: flex;
+  flex-direction: column;
+  margin-top: 18px;
+  padding-right: 6px;
+}
+.caption-title { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+.caption-sub { color: var(--muted-color); font-size: 15px; }
+
+/* Utility override - ensure no parent padding creates visual gaps */
+.trend-container, .main-banner, .banner-inner, .left-banners, .mini-banner {
+  background: transparent !important;
+  box-sizing: border-box;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1000px) {
+  :root { --banner-height: 380px; --mini-height: 180px; }
+  .trend-container { gap: 20px; }
+}
+
+@media (max-width: 800px) {
+  body { margin: 20px; }
+  .trend-container { flex-direction: column; }
+  .left-banners { width: 100%; flex-direction: row; gap: 12px; }
+  .mini-banner { flex: 1; padding: 10px; }
+  .mini-banner > img { height: 120px; object-fit: cover; }
+  :root { --banner-height: 320px; --mini-height: 120px; }
+}
+
+
+
+
+/* бул популярност коды */
+
+.popular-section {
+  width: 83%;
+  margin: 60px auto;
+  font-family: "Inter", sans-serif;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.popular-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.popular-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.popular-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.image-box {
+  width: 100%;
+  height: 320px; /* барлық сурет тең биіктікте */
+  overflow: hidden;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* пропорция сақтайды */
+  transition: transform 0.3s ease;
+}
+
+.popular-card:hover img {
+  transform: scale(1.05);
+}
+
+.text-box {
+  padding: 14px 16px 18px;
+}
+
+.item-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.item-desc {
+  font-size: 15px;
+  color: #777;
+  line-height: 1.4;
+}
+
+
+
+
+
+
+/* бул актуалност page */
+
+
+
+
+
+
+/* промо коды */
+
+body {
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.promo-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: 95%;
+}
+
+.promo-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 0 0;
+    width: 295px;
+    padding: 0 0 18px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 35px;
+}
+
+.promo-card img, .promo-placeholder {
+    width: 290px;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+    background: #f2f2f2;
+}
+
+.promo-placeholder {
+    display: block;
+}
+
+.promo-card h3 {
+    margin: 12px 0 0 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.promo-description {
+    margin: 6px 0 0 0;
+    color: #8d8d8d;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Optional: Responsive */
+@media (max-width: 1200px) {
+    .promo-container {
+        gap: 16px;
+    }
+    .promo-card, .promo-card img, .promo-placeholder {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+
+
+
+
+
+
+/* последный баннер */
+
+body {
+    background: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.lamoda-banner-row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin: 40px 0;
+}
+
+.lamoda-banner-image-block {
+    width: 950px;
+    height: 220px;
+    background: #e9ecef;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.lamoda-banner-image-block img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.lamoda-banner-info-block {
+    width: 330px;
+    background: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 40px;
+}
+
+.lamoda-banner-text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.lamoda-banner-title {
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    color: #181a19;
+    font-weight: 600;
+}
+
+.lamoda-banner-desc {
+    font-size: 20px;
+    color: #8d8d8d;
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+
+/* end  */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #fff;
+}
+
+.footer {
+  background: #111;
+  color: #fff;
+  font-size: 14px;
+  padding: 50px 0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #333;
+  padding-bottom: 40px;
+}
+
+.footer-subscribe {
+  max-width: 400px;
+}
+
+.footer-subscribe h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.subscribe-form {
+  display: flex;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #555;
+  padding-bottom: 5px;
+}
+
+.subscribe-form input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #555;
+  color: #fff;
+  width: 200px;
+  padding: 8px 0;
+  outline: none;
+}
+
+.subscribe-form button {
+  margin-left: 10px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 8px 18px;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+  background: #fff;
+  color: #000;
+}
+
+.terms-link {
+  display: inline-block;
+  margin: 10px 0 20px;
+  color: #9a9a9a;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.footer-qr img {
+  width: 80px;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.footer-qr p {
+  color: #aaa;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+}
+
+.footer-links h4 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  padding: 25px 0;
+  flex-wrap: wrap;
+}
+
+.footer-middle .country {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.socials img {
+  width: 22px;
+  filter: invert(1);
+  margin-right: 10px;
+}
+
+.payments img {
+  width: 45px;
+  filter: invert(1);
+  margin-right: 10px;
+}
+
+.payments span {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.footer-bottom {
+  padding-top: 30px;
+}
+
+.footer-bottom h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.footer-nav a {
+  color: #ccc;
+  border: 1px solid #333;
+  padding: 5px 10px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.footer-nav a:hover {
+  border-color: #fff;
+  color: #fff;
+}
+
+.footer-text {
+  color: #aaa;
+  max-width: 900px;
+  line-height: 1.6;
+}
+
+.footer-text h4 {
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+
+
+
+
+/* products html */
+.catt {
+  display: flex;
+  gap: 15px;
+  font-size: 12px;
+  padding-left: 150px;
+}
+
+.the-categories2 {
+    background: #fff;
+    border-radius: 24px 24px 34px 34px;
+    padding: 30px 22px 24px 22px;
+    width: 320px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 16px 0 16px 0;
+    padding-left: 150px;
+}
+
+.category-card2 {
+    display: flex;
+    align-items: center;
+    padding: 7px 0 7px 0;
+    border-radius: 6px;
+    transition: background 0.15s;
+    cursor: pointer;
+}
+
+.category-card2:hover {
+    background: #f3f3f3;
+}
+
+.category-card2 h1 {
+    font-size: 1.09rem;
+    font-weight: 400;
+    color: #222;
+    margin: 0;
+}
+
+.the-categories2 a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.smal1 {
+  display: flex;
+}
+
+
+
+
+
+/* product filter  */
+
+body {
+    background: #fafafa;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin: 40px auto;
+    max-width: 1200px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    width: 270px;
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.product-img-section {
+    position: relative;
+    background: #f4f4f4;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img {
+    max-width: 90%;
+    max-height: 220px;
+    border-radius: 8px;
+}
+
+.like-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.like-btn:hover {
+    color: #ff6336;
+}
+
+.discount-label {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background: #ff6336;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 2px 12px;
+    border-radius: 0 8px 0 0;
+}
+
+.product-content {
+    padding: 18px 16px 14px 16px;
+}
+
+.product-prices {
+    margin-bottom: 5px;
+    font-size: 22px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.old-price {
+    color: #aaa;
+    text-decoration: line-through;
+    font-size: 18px;
+}
+
+.price {
+    color: #ff6336;
+    font-weight: bold;
+}
+
+.product-name {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.product-desc {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.product-rating {
+    font-size: 16px;
+    color: #222;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.star {
+    color: #ffb400;
+    font-size: 20px;
+}
+
+.rating-count {
+    font-size: 14px;
+    color: #888;
+    font-weight: normal;
+}
+a {
+    text-decoration: none !important;
+    color: inherit !important;
+}
+
+
+
+
+/* бул get коды продукт,гет */
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* Негізгі контейнер */
+.product-layout {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100vw;
+  min-height: 100vh;
+  background: #fff;
+  gap: 0;
+  padding-left: 45px;
+}
+
+/* Галерея бөлімі */
+.product-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 32px;
+  margin-left: 44px;
+}
+
+/* Жоғарғы қатар (2 сурет) */
+.gallery-row.top-row {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+}
+
+/* Төменгі қатар (3 сурет) */
+.gallery-row.bottom-row {
+  display: flex;
+  flex-direction: row;
+  gap: 18px;
+}
+
+/* Галерея суреттер */
+.gallery-img {
+  object-fit: cover;
+  background: #fff;
+  border: none;
+  box-shadow: none;
+  margin: 0;
+  border-radius: 0;
+  display: block;
+}
+
+/* Жоғарғы суреттердің өлшемдері */
+.gallery-top-img {
+  width: 340px;
+  height: 420px;
+}
+
+/* Төменгі суреттердің өлшемдері */
+.gallery-bottom-img {
+  width: 221px;
+  height: 190px;
+}
+
+.product-info {
+  min-width: 630px;
+  padding: 32px 36px 0 66px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.product-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #262626;
+}
+.product-category {
+  font-size: 1.1rem;
+  color: #9a9a9a;
+  margin-bottom: 8px;
+}
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.star {
+  color: #ffd700;
+  font-size: 1.2rem;
+}
+.star.empty {
+  color: #e0e0e0;
+}
+.rating-count {
+  font-size: 0.95rem;
+  color: #7d7d7d;
+  margin-left: 8px;
+}
+.product-price-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.product-old-price {
+  font-size: 1.25rem;
+  color: #bababa;
+  text-decoration: line-through;
+}
+.product-price {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ff496e;
+}
+.discount {
+  background: #ff496e;
+  color: #fff;
+  font-size: 1rem;
+  padding: 2px 7px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+.product-popular .popular-label {
+  background: #ff496e;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+.product-desc {
+  font-size: 1.1rem;
+  color: #353535;
+  margin-bottom: 14px;
+  min-height: 38px;
+  padding-top: 15px;
+}
+.product-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.size-select {
+  padding: 8px 18px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background: #fafafa;
+}
+.cart-btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background 0.18s;
+}
+.cart-btn:hover {
+  background: #ff496e;
+}
+
+.like-btn:hover {
+  background: #ff496e;
+  color: #fff;
+}
+.delivery-info {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #676767;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .gallery-top-img { width: 160px; height: 210px;}
+  .gallery-bottom-img { width: 100px; height: 140px;}
+  .product-info { min-width: 220px; padding: 18px 12px 0 18px;}
+}
+
+
+
+
+
+.order-page {
+  text-decoration: none;
+}
+
+
+
+
+
+
+

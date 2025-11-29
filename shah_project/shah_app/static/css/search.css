@@ -1,0 +1,286 @@
+.big {
+    display: flex;
+    background-color: black;
+    color: white;
+    height: 30px;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    margin: 0;
+    font-size: 15px;
+}
+body {
+    margin: 0; /* бүкіл беттегі әдепкі бос орынды алып тастайды */
+}
+.card1 {
+    display: flex;
+    align-items: center;
+    padding-left: 150px;
+    padding-top: 10px;
+}
+.card2 {
+    display: flex;
+    align-items: center;
+    padding-left: 725px;
+    padding-top: 10px;
+}
+.card3 {
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+    padding-top: 10px;
+}
+.picter1 {
+    height: 30px;
+}
+.picter2 {
+    height: 25px;
+}
+.picter3 {
+    height: 25px;
+}
+.big2 {
+    display: flex;
+    padding-left: 150px;
+    gap: 25px;
+    align-items: center;
+    padding-top: 15px;
+}
+.title1 {
+    padding-left: 250px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.logo-link {
+    text-decoration: none; /* сызықты алып тастайды */
+    color: black; /* қара түске бояйды */
+    font-family: serif; /* lamoda шрифтіне ұқсас */
+}
+.card4 {
+    display: flex;
+    gap: 25px;
+}
+.card5 {
+    display: flex;
+    gap: 25px;
+    padding-left: 320px;
+    align-items: center;
+}
+.button1 {
+    background-color: white;
+    border-radius: 5px;
+    width: 85px;
+    height: 35px;
+}
+.picter4 {
+    width: 5px;
+    height: 5px;
+}
+.the1 {
+    width: 25px;
+    height: 25px;
+}
+.card6 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* Сілтемедегі тексттің астын алып тастаймыз және түсті қара қыламыз */
+.cart-link {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* p-ға да нақты түс береміз */
+.cart-link p {
+    color: black;
+    margin: 0;
+}
+.card7 {
+    display: flex;
+    margin-bottom: 5px;
+    padding-top: 25px;
+}
+.card8 {
+    display: flex;
+    gap: 20px;
+    padding-left: 150px;
+}
+.the-p {
+    color: red;
+}
+
+
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-left: 85px;
+  height: 35px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-button {
+  background-color: black;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-button img {
+  width: 16px;
+  height: 16px;
+}
+
+
+
+/* product filter  */
+
+body {
+    background: #fafafa;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin: 40px auto;
+    max-width: 1200px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    width: 270px;
+    position: relative;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.product-img-section {
+    position: relative;
+    background: #f4f4f4;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img {
+    max-width: 90%;
+    max-height: 220px;
+    border-radius: 8px;
+}
+
+.like-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.like-btn:hover {
+    color: #ff6336;
+}
+
+.discount-label {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background: #ff6336;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 2px 12px;
+    border-radius: 0 8px 0 0;
+}
+
+.product-content {
+    padding: 18px 16px 14px 16px;
+}
+
+.product-prices {
+    margin-bottom: 5px;
+    font-size: 22px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.old-price {
+    color: #aaa;
+    text-decoration: line-through;
+    font-size: 18px;
+}
+
+.price {
+    color: #ff6336;
+    font-weight: bold;
+}
+
+.product-name {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.product-desc {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.product-rating {
+    font-size: 16px;
+    color: #222;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.star {
+    color: #ffb400;
+    font-size: 20px;
+}
+
+.rating-count {
+    font-size: 14px;
+    color: #888;
+    font-weight: normal;
+}
+a {
+    text-decoration: none !important;
+    color: inherit !important;
+}

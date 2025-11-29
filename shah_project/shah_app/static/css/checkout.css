@@ -1,0 +1,215 @@
+.big {
+    display: flex;
+    background-color: black;
+    color: white;
+    height: 30px;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    margin: 0;
+    font-size: 15px;
+}
+body {
+    margin: 0; /* бүкіл беттегі әдепкі бос орынды алып тастайды */
+}
+.card1 {
+    display: flex;
+    align-items: center;
+    padding-left: 150px;
+    padding-top: 10px;
+}
+.card2 {
+    display: flex;
+    align-items: center;
+    padding-left: 725px;
+    padding-top: 10px;
+}
+.card3 {
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+    padding-top: 10px;
+}
+.picter1 {
+    height: 30px;
+}
+.picter2 {
+    height: 25px;
+}
+.picter3 {
+    height: 25px;
+}
+.big2 {
+    display: flex;
+    padding-left: 150px;
+    gap: 25px;
+    align-items: center;
+    padding-top: 15px;
+}
+.title1 {
+    padding-left: 250px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.logo-link {
+    text-decoration: none; /* сызықты алып тастайды */
+    color: black; /* қара түске бояйды */
+    font-family: serif; /* lamoda шрифтіне ұқсас */
+}
+.card4 {
+    display: flex;
+    gap: 25px;
+}
+.card5 {
+    display: flex;
+    gap: 25px;
+    padding-left: 320px;
+    align-items: center;
+}
+.button1 {
+    background-color: white;
+    border-radius: 5px;
+    width: 85px;
+    height: 35px;
+}
+.picter4 {
+    width: 5px;
+    height: 5px;
+}
+.the1 {
+    width: 25px;
+    height: 25px;
+}
+.card6 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* Сілтемедегі тексттің астын алып тастаймыз және түсті қара қыламыз */
+.cart-link {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* p-ға да нақты түс береміз */
+.cart-link p {
+    color: black;
+    margin: 0;
+}
+.card7 {
+    display: flex;
+    margin-bottom: 5px;
+    padding-top: 25px;
+}
+.card8 {
+    display: flex;
+    gap: 20px;
+    padding-left: 150px;
+}
+.the-p {
+    color: red;
+}
+
+
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-left: 85px;
+  height: 35px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-button {
+  background-color: black;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-button img {
+  width: 16px;
+  height: 16px;
+}
+
+
+
+
+
+
+
+
+.checkout-container {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 30px 35px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    font-family: "Inter", sans-serif;
+}
+
+.checkout-container h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #111;
+}
+
+.checkout-container form p {
+    margin-bottom: 15px;
+}
+
+.checkout-container input,
+.checkout-container select,
+.checkout-container textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.checkout-container input:focus,
+.checkout-container select:focus,
+.checkout-container textarea:focus {
+    border-color: #000;
+}
+
+.checkout-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.checkout-btn:hover {
+    opacity: 0.85;
+}

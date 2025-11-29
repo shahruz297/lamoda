@@ -1,0 +1,191 @@
+/* Жалпы фон */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 10, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+/* Негізгі popup терезе */
+.cart-popup {
+    background: #fff;
+    width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 10px;
+    padding: 25px;
+    position: relative;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Жабу батырмасы */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    text-decoration: none;
+    font-size: 26px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Тақырып */
+.popup-title {
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Өнім блогы */
+.popup-product {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-left: 150px;
+}
+
+.product-img {
+    width: 100px;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.product-info h6 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.text-muted {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Баға */
+.price-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.new-price {
+    color: #e60023;
+    font-weight: 600;
+}
+
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+
+/* Сан бақылау */
+.quantity-control {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.qty-btn {
+    background: #f0f0f0;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    font-size: 18px;
+    line-height: 1;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.qty {
+    display: inline-block;
+    width: 25px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Ұсынылатын тауарлар */
+.recommendations {
+    margin-top: 25px;
+}
+
+.recommendations h6 {
+    font-weight: 600;
+}
+
+.recommendations-list {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px 0;
+}
+
+.rec-item {
+    width: 120px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.rec-item img {
+    width: 100%;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+.rec-name {
+    font-size: 13px;
+    margin: 5px 0 2px;
+}
+
+.rec-price {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Төменгі бөлік */
+.bottom-section {
+    margin-top: 25px;
+}
+
+.cart-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.popup-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-dark {
+    background: #000;
+    color: #fff;
+    border-radius: 5px;
+    padding: 8px 20px;
+}
+
+.btn-outline-dark {
+    border: 1px solid #000;
+    color: #000;
+    border-radius: 5px;
+    padding: 8px 20px;
+}
+
+.btn-outline-dark:hover {
+    background: #000;
+    color: #fff;
+}

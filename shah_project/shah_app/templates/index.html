@@ -1,0 +1,331 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shahruz</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="big">
+        <div class="card1">
+            <img class="picter1" src="{% static 'image/2025-10-08_12-48-02.png' %}" alt="error">
+            <p>г. Шымкент </p>
+        </div>
+        <div class="card2">
+            <img class="picter2" src="{% static 'image/2025-10-08_14-46-41.png' %}" alt="">
+            <p>доставка с примеркой</p>
+        </div>
+        <div class="card3">
+            <img class="picter3" src="{% static 'image/2025-10-09_22-01-49.png' %}" alt="">
+            <p>платите когда хотите</p>
+        </div>
+    </div>
+    <div class="big2">
+        <div class="card4">
+            <p>Женщинам</p>
+            <p>Мужчинам</p>
+            <p>Детям</p>
+        </div>
+        <div class="title1">
+            <h1>lamoda</h1>
+        </div>
+        <div class="card5">
+            <a href="{% url 'register'%}"><button class="button1">Войти</button></a>
+            <div class="card6">
+              <a href="{% url 'cart_detail2' %}" class="cart-link">
+                <img class="the1" src="{% static 'image/2025-10-10_20-24-00.png' %}" alt="">
+                <p>Корзина</p>
+              </a>
+            </div>
+        </div>
+    </div>
+    <div class="card7">
+        <div class="card8">
+            <p>Новинки</p>
+            <p>Одежда</p>
+            <p>Обувь</p>
+            <p>Аксессуары</p>
+            <p>Бренды</p>
+            <p>Premium</p>
+            <p>Спорт</p>
+            <p>Красота</p>
+            <p>Дом</p>
+            <p class="the-p">Made in KZ</p>
+            <p class="the-p">Sale%</p>
+        </div>
+        <form method="get" action="{% url 'home' %}">
+          <div class="search-box">
+              <input type="text" name="q" placeholder="Поиск">
+              <button class="search-button" type="submit">
+                  <img src="{% static 'image/search.png' %}" alt="">
+              </button>
+          </div>
+        </form>
+    </div>
+
+
+    <!-- search box -->
+
+
+
+
+
+
+<!--big banner-->
+<section class="banner-section">
+  <div class="banner-left">
+    {% for b in banners %}
+    <div class="main-banner">
+      <img src="{{ b.image.url }}" alt="{{ b.name }}">
+      <div class="banner-info">
+        <h2>{{ b.name }}</h2>
+        <p>{{ b.description }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="banner-right">
+    {% for mb in minibanners %}
+    <div class="small-banner">
+      <img src="{{ mb.image.url }}" alt="{{ mb.name }}">
+      <div class="banner-info">
+        <h3>{{ mb.name }}</h3>
+        <p>{{ mb.description }}</p>
+      </div>
+    </div>
+    {% endfor %}
+
+    {% for rb in banner2 %}
+    <div class="small-banner">
+      <img src="{{ rb.image.url }}" alt="{{ rb.name }}">
+      <div class="banner-info">
+        <h3>{{ rb.name }}</h3>
+        <p>{{ rb.description }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+
+    
+    
+    <p class="p-categ">Категории</p>
+    <div class="categories-container">
+    {% for cat in categorys %}
+    <a href="{%  url 'cat_detail' cat.id%}">
+        <div class="category-card">
+            <h1>{{ cat.name }}</h1>
+            <img src="{{cat.image.url }}" alt="product.name">
+        </div>
+    </a>
+    {% endfor %}
+    </div>
+
+
+
+
+
+
+
+    <section class="trend-section">
+      <div class="trend-container">
+        <!-- Left side (mini banners) -->
+        <div class="left-banners">
+          {% for rightban in right_banners%}
+          <div class="mini-banner">
+            <img src="{{ rightban.image.url }}" alt="Джинсы">
+          </div>
+          {% endfor %}
+
+          {% for rightban2 in right_banner2 %}
+          <div class="mini-banner">
+            <img src="{{rightban2.image.url}}" alt="Костюмы и худи">
+          </div>
+          {% endfor %}
+        </div>
+
+        <!-- Right side (main banner) -->
+        <div class="main-banner">
+            {% for bann in banners2 %}
+          <div class="banner-inner">
+            <img src="{{bann.image.url}}" alt="Тренд баннер" class="banner-img">
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+
+
+
+<!-- population page -->
+
+<section class="popular-section">
+  <h2 class="section-title">Популярное</h2>
+
+  <div class="popular-container">
+    {% for item in popul %}
+    <div class="popular-card">
+      <div class="image-box">
+        <img src="{{ item.image.url }}" alt="{{ item.name }}">
+      </div>
+      <div class="text-box">
+        <h3 class="item-name">{{ item.name }}</h3>
+        <p class="item-desc">{{ item.description }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+
+
+<!-- бул актуалност page -->
+
+
+
+
+
+<!-- promotions section -->
+
+<div class="promo-container">
+        {% for item in promo %}
+        <div class="promo-card">
+            {% if item.image1 %}
+            <img src="{{ item.image1.url }}" alt="{{ item.name }}">
+            {% else %}
+            <div class="promo-placeholder"></div>
+            {% endif %}
+            <h3>{{ item.name }}</h3>
+            <p class="promo-description">
+                {{ item.description }}
+            </p>
+        </div>
+        {% endfor %}
+    </div>
+
+
+    {% for banner in bannerend %}
+    <div class="lamoda-banner-row">
+        <div class="lamoda-banner-image-block">
+            {% if banner.image1 %}
+                <img src="{{ banner.image1.url }}" alt="{{ banner.name }}">
+            {% endif %}
+            <!-- Суреттің үстіне текст қою керек болса, осы жерге қоюға болады -->
+        </div>
+        <div class="lamoda-banner-info-block">
+            <div class="lamoda-banner-text">
+                <span class="lamoda-banner-title">{{ banner.name }}</span>
+                <span class="lamoda-banner-desc">{{ banner.description|linebreaksbr }}</span>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+
+
+
+
+    <!--end-->
+    
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-top">
+      <div class="footer-subscribe">
+        <h2>Скидка 10% за подписку<br>на новинки и акции</h2>
+        <div class="subscribe-form">
+          <input type="email" placeholder="Email">
+          <button>Подписаться</button>
+        </div>
+        <a href="#" class="terms-link">Условия акции</a>
+        <div class="footer-qr">
+          <img src="{% static 'image/2025-10-28_18-08-47.png' %}" alt="QR">
+          <img src="{% static 'image/2025-10-28_18-12-46.png' %}" alt="QR">
+          <p>Скидка 10% на первый заказ<br>в приложении Lamoda</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="column">
+          <h4>Помощь</h4>
+          <ul>
+            <li><a href="#">Статус заказа по номеру</a></li>
+            <li><a href="#">Мои заказы</a></li>
+            <li><a href="#">Условия доставки</a></li>
+            <li><a href="#">Возврат</a></li>
+            <li><a href="#">Как оформить заказ</a></li>
+            <li><a href="#">Как выбрать размер</a></li>
+            <li><a href="#">Центр поддержки Lamoda</a></li>
+            <li><a href="#">Lamoda club</a></li>
+          </ul>
+        </div>
+
+        <div class="column">
+          <h4>О нас</h4>
+          <ul>
+            <li><a href="#">Публичная оферта</a></li>
+            <li><a href="#">Вакансии</a></li>
+          </ul>
+        </div>
+
+        <div class="column">
+          <h4>Партнерам</h4>
+          <ul>
+            <li><a href="#">Стать продавцом маркетплейса</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-middle">
+      <p class="country">🇰🇿 Казахстан</p>
+      <div class="socials">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/145/145812.png" alt="vk"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="inst"></a>
+      </div>
+      <div class="payments">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="Visa">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/MasterCard_Logo.svg" alt="MasterCard">
+        <span>Доступны другие способы оплаты</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <h3>Интернет-магазин одежды, обуви и аксессуаров, косметики и парфюмерии</h3>
+      <div class="footer-nav">
+        <a href="#">Женщинам</a>
+        <a href="#">Мужчинам</a>
+        <a href="#">Девочкам</a>
+        <a href="#">Мальчикам</a>
+        <a href="#">Подборки</a>
+        <a href="#">Бренды</a>
+        <a href="#">О компании</a>
+      </div>
+      <div class="footer-text">
+        <h4>Огромный выбор</h4>
+        <p>
+          Интернет-магазин Lamoda.kz – лучшее место для покупки модной женской одежды и обуви новых коллекций.
+          Здесь можно найти все: от элегантных платьев до строгих деловых костюмов. Делать покупки на Lamoda.kz легко —
+          всего пара кликов, и заказ оформлен.
+        </p>
+        <p>
+          В каталоге представлены известные бренды различных категорий: премиум, масс-маркет, эконом, дизайнерская одежда.
+          Большой выбор аксессуаров, косметики, парфюма и товаров для спорта и фитнеса.
+        </p>
+        <h4>Доставка с примеркой</h4>
+        <p>Товары, заказанные по каталогу Lamoda.kz можно примерить перед оплатой. По желанию покупательницы курьер привозит несколько размеров и моделей на выбор. Товар оплачивается после примерки. При онлайн-оплате доставка заказа бесплатна.
+           По услуге Lamoda Super Express в Алматы и Астану товары доставляются на следующий день после оформления заказа. В города Алматы, Астана, Актобе, Актау, Атырау, Кокшетау, Караганда, Тараз,Темиртау,Усть-Каменогорск, Шымкент, Павлодар, Петропавловск, Уральск, Костанай, Кызылорда заказы доставляются в максимально короткие сроки. В другие города и поселки Казахстана доставка организована Казпочтой.
+        </p>
+        <h4>Оплата и возврат</h4>
+        <p>
+          Товары, заказанные по каталогу Lamoda.kz можно примерить перед оплатой. По желанию покупательницы курьер привозит несколько размеров и моделей на выбор. Товар оплачивается после примерки. При онлайн-оплате доставка заказа бесплатна. По услуге Lamoda Super Express в Алматы и Астану товары доставляются на следующий день после оформления заказа. В города Алматы, Астана, Актобе, Актау, Атырау, Кокшетау, Караганда, Тараз,Темиртау,Усть-Каменогорск, Шымкент, Павлодар, Петропавловск, Уральск, Костанай, Кызылорда заказы доставляются в максимально короткие сроки. В другие города и поселки Казахстана доставка организована Казпочтой.
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

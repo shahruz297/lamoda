@@ -1,0 +1,152 @@
+/* login css */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #232323;
+    min-height: 100vh;
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.76);
+    z-index: 1;
+}
+
+.auth-modal {
+    position: fixed;
+    left: 50%;
+    top: 52%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    border-radius: 14px;
+    width: 370px;
+    min-width: 260px;
+    padding: 36px 30px 32px 30px;
+    z-index: 10;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.20);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.close-modal {
+    position: absolute;
+    right: 19px;
+    top: 14px;
+    background: transparent;
+    border: none;
+    font-size: 1.65rem;
+    color: #bbb;
+    cursor: pointer;
+    transition: color 0.18s;
+    z-index: 20;
+}
+
+.close-modal:hover {
+    color: #111;
+}
+
+.auth-modal h2 {
+    font-size: 1.36rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+    margin-top: 16px;
+    text-align: left;
+    color: #353535;
+}
+
+.modal-extrainfo {
+    font-size: 1rem;
+    color: #454545;
+    margin-bottom: 18px;
+}
+
+.modal-extrainfo a {
+    color: #337ab7;
+    text-decoration: none;
+    margin-left: 4px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.modal-extrainfo a:hover {
+    color: #7c2978;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.auth-form label {
+    font-size: 0.97rem;
+    margin-bottom: 2px;
+    color: #555;
+}
+
+.auth-form input {
+    padding: 12px 13px;
+    font-size: 1.08rem;
+    border: none;
+    border-bottom: 2px solid #e9e9e9;
+    outline: none;
+    border-radius: 0;
+    margin-bottom: 8px;
+    background: #fafafa;
+    transition: border-color 0.18s;
+}
+
+.auth-form input:focus {
+    border-bottom-color: #ca5485;
+    background: #fff;
+}
+
+.input-label {
+    font-size: 0.98rem;
+    color: #c2c2c2;
+    margin-top: 2px;
+}
+
+.input-label-error {
+    color: #f7557a;
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.modal-btn {
+    margin-top: 12px;
+    width: 100%;
+    padding: 14px 0;
+    font-size: 1.08rem;
+    background: #e6e6e6;
+    color: #585858;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.17s;
+}
+
+.modal-btn:hover {
+    background: #ca5485;
+    color: #fff;
+}
+
+.modal-social {
+    text-align: center;
+    margin-top: 18px;
+    margin-bottom: 2px;
+    color: #757575;
+    font-size: 1.08rem;
+}
+
+@media (max-width: 480px) {
+    .auth-modal {
+        width: 98vw;
+        min-width: 0;
+        padding: 19px 8px 22px 8px;
+    }
+}

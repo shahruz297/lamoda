@@ -1,0 +1,135 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}"> 
+</head>
+<body>
+    <div class="big">
+        <div class="card1">
+            <img class="picter1" src="{% static 'image/2025-10-08_12-48-02.png' %}" alt="error">
+            <p>г. Шымкент </p>
+        </div>
+        <div class="card2">
+            <img class="picter2" src="{% static 'image/2025-10-08_14-46-41.png' %}" alt="">
+            <p>доставка с примеркой</p>
+        </div>
+        <div class="card3">
+            <img class="picter3" src="{% static 'image/2025-10-09_22-01-49.png' %}" alt="">
+            <p>платите когда хотите</p>
+        </div>
+    </div>
+    <div class="big2">
+        <div class="card4">
+            <p>Женщинам</p>
+            <p>Мужчинам</p>
+            <p>Детям</p>
+        </div>
+        <div class="title1">
+            <a href="{% url 'home' %}" class="logo-link">
+                <h1>lamoda</h1>
+            </a>
+        </div>
+        <div class="card5">
+            <a href="{% url 'register'%}"><button class="button1">Войти</button></a>
+            <div class="card6">
+                <a href="{% url 'cart_detail2'  %}" class="cart-link">
+                    <img class="the1" src="{% static 'image/2025-10-10_20-24-00.png' %}" alt="">
+                    <p>Корзина</p>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="card7">
+        <div class="card8">
+            <p>Новинки</p>
+            <p>Одежда</p>
+            <p>Обувь</p>
+            <p>Аксессуары</p>
+            <p>Бренды</p>
+            <p>Premium</p>
+            <p>Спорт</p>
+            <p>Красота</p>
+            <p>Дом</p>
+            <p class="the-p">Made in KZ</p>
+            <p class="the-p">Sale%</p>
+        </div>
+        <form method="get" action="{% url 'home' %}">
+          <div class="search-box">
+              <input type="text" name="q" placeholder="Поиск">
+              <button class="search-button" type="submit">
+                  <img src="{% static 'image/search.png' %}" alt="">
+              </button>
+          </div>
+        </form>
+    </div>
+
+
+
+
+
+    <div class="catt">
+        <p>Главная</p>
+        <p>/</p>
+        <p>Женщинам</p>
+        <p>/</p>
+        <p>Обув</p>
+    </div>
+    <!--categ 2-->
+    <div class="smal1">
+    <div class="the-categories2">
+        {% for categ in category2 %}
+        <a href="{%  url 'cat_detail' categ.id%}">
+            <div class="category-card2">
+                <h1>{{ categ.name }}</h1>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+    
+
+
+    <div class="products-container">
+        {% for product in products %}
+        <a href="{% url 'item' product.id %}">
+        <div class="product-card">
+            <div class="product-img-section">
+                <img src="{{ product.image.url }}" alt="{{ product.name }}" class="product-img">
+                <button class="like-btn">&#9825;</button>
+                {% if product.old_price and product.old_price > product.price %}
+                <div class="discount-label">
+                    {{ product.old_price}}
+                    {{product.price}}
+
+                </div>
+                {% endif %}
+            </div>
+            <div class="product-content">
+                <div class="product-prices">
+                    {% if product.old_price and product.old_price > product.price %}
+                    <span class="old-price">{{ product.old_price|floatformat:0 }}</span>
+                    {% endif %}
+                    <span class="price">{{ product.price|floatformat:0 }} ₸</span>
+                </div>
+                <div class="product-name">{{ product.name }}</div>
+                <div class="product-desc">{{ product.description }}</div>
+                {% if product.raiting %}
+                <div class="product-rating">
+                    <span class="star">&#9733;</span>
+                    {{ product.raiting|floatformat:1 }}
+                    <span class="rating-count">(65)</span>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        </a>
+        {% endfor %}
+    </div>
+
+
+    
+</body>
+</html>
